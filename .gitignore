@@ -1,0 +1,40 @@
+# Arquivos de Build gerados
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+/build/
+
+# Arquivos da IDE
+# IntelliJ
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# Arquivos locais (não devem ir para o repositório)
+# Local configuration files (sdk path, etc)
+local.properties
+/keystores/
+*.keystore
+
+# Logs e arquivos temporários
+captures/
+.externalNativeBuild/
+.cxx/
+*.log
+
+# Arquivos do Gradle
+.gradle/
+/gradle/
+gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Arquivos de dependências do Kover
+*.kover
