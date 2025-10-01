@@ -28,7 +28,8 @@ Para executar este projeto, você precisará do Android Studio instalado em sua 
 
 1.  **Clone o repositório:**
     ```bash
-     git clone [https://github.com/Amanda-Sol/android-login-app.git](https://github.com/Amanda-Sol/android-login-app.git)
+    git clone https://github.com/Amanda-Sol/android-login-app.git
+
     ```
     
 
